@@ -1,0 +1,4 @@
+node score-hook.mjs "Stop buying bitter matcha. See this ceremonial matcha kit." "Ceremonial matcha kit"
+{
+  "score": 1.18,
+  "verdict": "average",
