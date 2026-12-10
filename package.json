@@ -1,0 +1,18 @@
+{
+  "name": "pluck-mcp-x402-starter",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Minimal Pluck TikTok Shop hook scorer starter with MCP and x402 discovery examples.",
+  "license": "MIT",
+  "scripts": {
+    "score-hook": "node score-hook.mjs",
+    "x402-challenge": "node x402-challenge.mjs",
+    "test": "node test.js"
+  },
+  "keywords": ["pluck", "mcp", "x402", "tiktok-shop", "ecommerce", "agent"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KroteikO/pluck-mcp-x402-starter.git"
+  }
+}
